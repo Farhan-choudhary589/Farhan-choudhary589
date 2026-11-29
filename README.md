@@ -1,3 +1,4 @@
+<img width="2172" height="724" alt="Amazon Account Manager + Amazon Marketplace Specialist + Amazon PPC" src="https://github.com/user-attachments/assets/6192ed75-390c-42b9-8655-b12660204642" />
 <div align="center">
 
 FARHAN UR REHMAN
