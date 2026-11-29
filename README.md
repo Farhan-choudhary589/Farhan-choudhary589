@@ -58,7 +58,7 @@ Performance audits and reporting: Analyze sales, PPC, conversion, inventory, and
 
 
 <h3 align="left"><img height="60" src="https://img.shields.io/badge/E--commerce%20Executive%20%E2%86%92%20Amazon%20Virtual%20Assistant%20%E2%86%92%20Senior%20Amazon%20Account%20Manager%20%E2%86%92%20Team%20Manager%20%E2%80%94-TECHICONIX-FF9900?style=for-the-badge&amp;labelColor=FF9900" alt="E-commerce Executive → Amazon Virtual Assistant → Senior Amazon Account Manager → Team Manager — TECHICONIX"></h3>
-Feb 2023–Apr 2026 | 3 years 2 months | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients
+<em><sub>Feb 2023–Apr 2026 | 3 years 2 months | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients</sub></em>
 Progressed from managing individual client accounts to a client-facing strategic role and Team Manager, overseeing team operations and performance. Managed Amazon Seller Central accounts end-to-end, including PPC portfolio creation and optimization, catalog management, bulk listing creation, listing audits, graphical content analysis, FBA/FBM and inventory management, MCF, order management, account health, customer service, promotions and deals, analytics and reporting, competitor and product research, listing issue resolution, Seller Support cases, and reimbursement claims.
 
 Managed Walmart listing optimization and quality improvements, Premium A+ Content creation and optimization, account health, order fulfillment and tracking, inventory, and 3PL coordination; monitored LSR, VTR, OTDR, and OTD metrics.
@@ -79,7 +79,7 @@ Coordinated a 14-member team, including task allocation, quality checks, daily o
 
 
 <h3 align="left"><img height="60" src="https://img.shields.io/badge/Amazon%20Account%20Manager%20%E2%80%94%20ECOMVA-%20-FF9900?style=for-the-badge&labelColor=FF9900" alt="Amazon Account Manager — ECOMVA"></h3>
-Jan 2022–Jan 2023 | 1 year | Jhelum, Pakistan
+<em><sub>Jan 2022–Jan 2023 | 1 year | Jhelum, Pakistan</sub></em>
 Led a full-cycle US product launch from product research and supplier sourcing through go-to-market and ranking optimization.
 
 Diagnosed and reversed a stagnant French-market listing, increasing daily sales from $80 to $1,500 through listing and visibility improvements.
@@ -91,7 +91,7 @@ Produced optimized listing content, A+ Content, and storefronts to strengthen br
 Monitored competitor positioning and adjusted strategy to maintain product ranking and market share.
 
 <h3 align="left"><img height="60" src="https://img.shields.io/badge/Certification%20and%20Internship-AMZ--DOC-FF9900?style=for-the-badge&amp;labelColor=FF9900" alt="Certification and Internship — AMZ-DOC"></h3>
-Oct 2021–Jan 2022 | 4 months | Jhelum, Pakistan
+<em><sub>Oct 2021–Jan 2022 | 4 months | Jhelum, Pakistan</sub></em>
 
 Completed an Amazon e-commerce certification course, ranking 2nd in class, followed by a paid internship and full-time offer.
 
