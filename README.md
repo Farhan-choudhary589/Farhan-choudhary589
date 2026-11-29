@@ -42,7 +42,7 @@ Etsy shop management: Worked under senior mentorship on a $500K+ Etsy brand acro
 
 
 <h3 align="left"><img height="60" src="https://img.shields.io/badge/Senior%20E--commerce%20Operations%20Specialist%20%E2%80%94%20PRIMEPULSE-%20-FF9900?style=for-the-badge&labelColor=FF9900" alt="**Senior E-commerce Operations Specialist — PRIMEPULS**E"></h3>
-Nov 2026–Present | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients | On-site, morning shift (Pakistan time)
+<em><sub>Nov 2026–Present | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients | On-site, morning shift (Pakistan time)</sub></em>
 
 Joined PRIMEPULSE as a Senior E-commerce Virtual Assistant, taking ownership of end-to-end marketplace account management, strategic planning, and daily operational execution. Responsible for optimizing account performance, coordinating team activities, managing marketplace challenges, and identifying growth opportunities.
 
