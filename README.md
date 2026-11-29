@@ -41,8 +41,7 @@ Etsy shop management: Worked under senior mentorship on a $500K+ Etsy brand acro
 
 
 
-<h3 align="left">
-  <img height="60" src="BADGE_URL?style=for-the-badge&labelColor=FF9900" alt="Senior E-commerce Operations Specialist — PRIMEPULSE">
+<h3 align="left"><img height="60" src="https://img.shields.io/badge/Senior%20E--commerce%20Operations%20Specialist%20%E2%80%94%20PRIMEPULSE-%20-FF9900?style=for-the-badge&labelColor=FF9900" alt="Senior E-commerce Operations Specialist — PRIMEPULSE"></h3>
 </h3>
 <em><sub>Nov 2026–Present | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients | On-site, morning shift (Pakistan time)</sub></em>
 
@@ -59,9 +58,7 @@ Account health and issue resolution: Monitor compliance and seller metrics; mana
 Performance audits and reporting: Analyze sales, PPC, conversion, inventory, and KPIs; deliver reports, audits, and data-led improvement plans.
 
 
-<h3 align="center">
-  <img src="https://img.shields.io/badge/E%2Dcommerce%20Executive%20%E2%86%92%20Amazon%20Virtual%20Assistant%20%E2%86%92%20Senior%20Amazon%20Account%20Manager%20%E2%86%92%20Team%20Manager%20%E2%80%94%20TECHICONIX-%20-FF9900?style=flat&labelColor=FF9900" alt="E-commerce Executive → Amazon Virtual Assistant → Senior Amazon Account Manager → Team Manager — TECHICONIX">
-</h3>
+<h3 align="left"><img height="60" src="https:/shields.io/badge/E%2Dcommerce%20Executive%20%E2%86%92%20Amazon%20Virtual%20Assistant%20%E2%86%92%20Senior%20Amazon%20Account%20Manager%20%E2%86%92%20Team%20Manager%20%E2%80%94%20TECHICONIX-%20-FF9900?style=for-the-badge&labelColor=FF9900" alt="E-commerce Executive → Amazon Virtual Assistant → Senior Amazon Account Manager → Team Manager — TECHICONIX"></h3> 
 <em><sub>Feb 2023–Apr 2026 | 3 years 2 months | Jhelum, Pakistan | Agency — US/UK/EU/Canada clients</sub></em>
 
 Progressed from managing individual client accounts to a client-facing strategic role and Team Manager, overseeing team operations and performance. Managed Amazon Seller Central accounts end-to-end, including PPC portfolio creation and optimization, catalog management, bulk listing creation, listing audits, graphical content analysis, FBA/FBM and inventory management, MCF, order management, account health, customer service, promotions and deals, analytics and reporting, competitor and product research, listing issue resolution, Seller Support cases, and reimbursement claims.
