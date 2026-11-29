@@ -9,7 +9,7 @@ E-Commerce Account Manager — Amazon | Walmart | eBay | Etsy PPC & Growth Strat
 
 ✉️ farhanrehman.info@gmail.com   |   📞 +92 323 5787688
 
-LinkedIn   |   Facebook   |   Instagram   |   TikTok
+[LinkedIn](https://www.linkedin.com/in/farhan-rehman-info/) | [Facebook](https://www.facebook.com/share/1PoTDwVGwo/) | [Instagram](https://www.instagram.com/fani_jutt_9966/) | [TikTok](https://www.tiktok.com/@choudhary_fani.027)
 
 <p><img src="https://img.shields.io/badge/AMAZON-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Amazon"> <img src="https://img.shields.io/badge/WALMART-0071CE?style=for-the-badge&logo=walmart&logoColor=white" alt="Walmart"> <img src="https://img.shields.io/badge/EBAY-5F5F5F?style=for-the-badge&logo=ebay&logoColor=white" alt="eBay"> <img src="https://img.shields.io/badge/ETSY-F1641E?style=for-the-badge&logo=etsy&logoColor=white" alt="Etsy"></p>
 
