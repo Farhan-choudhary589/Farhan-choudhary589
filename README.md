@@ -92,7 +92,7 @@ Produced optimized listing content, A+ Content, and storefronts to strengthen br
 
 Monitored competitor positioning and adjusted strategy to maintain product ranking and market share.
 
-<h3 align="left"><img height="60" src="https://img.shields.io/badge/Certification%20and%20Internship%20%E2%80%94%20AMZ%2DDOC-%20-FF9900?style=for-the-badge&labelColor=FF9900" alt="Certification and Internship — AMZ-DOC"></h3>
+<h3 align="left"><img height="60" src="https://img.shields.io/static/v1?label=Certification%20and%20Internship%20%E2%80%94%20AMZ-DOC&amp;message=&amp;color=FF9900&amp;labelColor=FF9900&amp;style=for-the-badge" alt="Certification and Internship — AMZ-DOC"></h3>
 <em><sub>Oct 2021–Jan 2022 | 4 months | Jhelum, Pakistan</sub></em>
 
 Completed an Amazon e-commerce certification course, ranking 2nd in class, followed by a paid internship and full-time offer.
